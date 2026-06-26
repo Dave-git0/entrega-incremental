@@ -1,37 +1,16 @@
-# 05 - Investigación guiada
+Respuestas a las preguntas
+La validación de formularios consiste en comprobar que los datos ingresados por el usuario sean correctos antes de procesarlos o almacenarlos.
+La validación en HTML utiliza atributos como required, min o type="email" para hacer comprobaciones básicas. JavaScript permite crear reglas más avanzadas y personalizadas.
+Porque pueden generar errores, información incorrecta, duplicados y afectar la calidad de los datos almacenados.
+localStorage es un espacio de almacenamiento del navegador que permite guardar información de forma local para conservarla incluso después de cerrar la página.
+localStorage tiene poca capacidad, no ofrece seguridad, solo funciona en el navegador del usuario y no permite trabajar con múltiples usuarios como una base de datos.
+La experiencia de usuario (UX) es la facilidad y comodidad con la que una persona interactúa con un formulario o una aplicación.
+Porque ayudan al usuario a entender exactamente qué hizo mal y cómo puede corregirlo rápidamente.
+Debe probar casos válidos, datos vacíos, formatos incorrectos, datos duplicados, funcionamiento en distintos navegadores y revisar que no existan errores en la consola.
+Utilizando etiquetas claras, buen contraste, navegación con teclado, mensajes comprensibles y compatibilidad con lectores de pantalla.
+Agregaría una base de datos y un sistema de usuarios para que la información sea compartida, segura y pueda consultarse desde cualquier dispositivo.
+Producto de investigación
 
-La actividad no termina cuando el sitio funciona. Debes investigar para comprender mejor las decisiones técnicas.
+Durante esta investigación aprendí que la validación de formularios es una parte fundamental del desarrollo web porque permite garantizar que la información ingresada por los usuarios sea correcta antes de almacenarla. HTML ofrece validaciones básicas mediante atributos como required y type="email", mientras que JavaScript permite crear reglas más completas y personalizadas. También comprendí que localStorage es útil para guardar información localmente, aunque presenta limitaciones importantes frente a una base de datos real, especialmente en temas de seguridad y acceso desde diferentes dispositivos.
 
-## Preguntas de investigación
-
-Responde con tus palabras:
-
-1. ¿Qué es la validación de formularios?
-2. ¿Qué diferencia hay entre validación HTML y validación con JavaScript?
-3. ¿Por qué no conviene guardar datos incompletos o duplicados?
-4. ¿Qué es `localStorage` y para qué sirve?
-5. ¿Qué limitaciones tiene `localStorage` frente a una base de datos real?
-6. ¿Qué significa experiencia de usuario en un formulario web?
-7. ¿Por qué los mensajes de error deben ser específicos?
-8. ¿Qué pruebas debe hacer un desarrollador antes de entregar un formulario?
-9. ¿Cómo se puede mejorar la accesibilidad de un formulario?
-10. ¿Qué mejora harías si este proyecto fuera usado por una comunidad real?
-
----
-
-## Palabras clave para buscar
-
-- HTML form validation
-- JavaScript form validation
-- UX forms best practices
-- localStorage JavaScript
-- data integrity
-- client-side validation
-- accessibility forms
-- responsive web design
-
----
-
-## Producto de investigación
-
-Entrega una respuesta breve de una página o media página donde expliques qué aprendiste y cómo se relaciona con el proyecto.
+Además, entendí que la experiencia de usuario (UX) influye directamente en la facilidad con la que una persona completa un formulario. Los mensajes de error deben ser claros y específicos para orientar al usuario sobre cómo corregir los datos ingresados. Antes de entregar un proyecto, es necesario realizar pruebas con información válida e inválida, verificar que no existan errores en la consola y comprobar que todas las funciones trabajen correctamente. Todo esto ayuda a mantener la integridad de los datos y a desarrollar aplicaciones más confiables y fáciles de utilizar.
